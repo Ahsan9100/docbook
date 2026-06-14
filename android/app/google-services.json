@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1076849592083",
+    "project_id": "appoint-4820b",
+    "storage_bucket": "appoint-4820b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1076849592083:android:2ab68d799ab24806bdbce6",
+        "android_client_info": {
+          "package_name": "com.campany.appoint"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByQgDGQ3xy7pNhkBNajSAX420c2wZuJvg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
